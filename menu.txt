@@ -1,0 +1,5 @@
+restaurant menu
+===============
+biryani: 200
+kacchi: 500
+chicken: 100
